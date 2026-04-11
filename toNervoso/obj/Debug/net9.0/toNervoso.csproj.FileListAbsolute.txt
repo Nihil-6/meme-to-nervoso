@@ -1,0 +1,15 @@
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\bin\Debug\net9.0\toNervoso.exe
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\bin\Debug\net9.0\toNervoso.deps.json
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\bin\Debug\net9.0\toNervoso.runtimeconfig.json
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\bin\Debug\net9.0\toNervoso.dll
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\bin\Debug\net9.0\toNervoso.pdb
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.AssemblyInfo.cs
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.sourcelink.json
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.dll
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\refint\toNervoso.dll
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.pdb
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\toNervoso.genruntimeconfig.cache
+C:\Users\user\Documents\Programacao\meme to nervoso\meme-to-nervoso\toNervoso\obj\Debug\net9.0\ref\toNervoso.dll
